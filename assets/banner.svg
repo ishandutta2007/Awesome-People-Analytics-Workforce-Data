@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <!-- Gradient for text -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <!-- Subtitle gradient -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing particles -->
+    <linearGradient id="particleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6"/>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.8"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.6"/>
+    </linearGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Animation for floating particles -->
+    <style type="text/css"><![CDATA[
+      @keyframes floatUp {
+        0% { transform: translateY(320px) scale(0); opacity: 0; }
+        10% { opacity: 0.6; }
+        90% { opacity: 0.6; }
+        100% { transform: translateY(-50px) scale(1); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.8; }
+      }
+      @keyframes flowRight {
+        0% { transform: translateX(-1280px); }
+        100% { transform: translateX(1280px); }
+      }
+      @keyframes shimmer {
+        0% { transform: translateX(-200%); }
+        100% { transform: translateX(200%); }
+      }
+      .particle { animation: floatUp 8s infinite ease-in-out; }
+      .pulse-ring { animation: pulse 3s infinite ease-in-out; }
+      .flow-line { animation: flowRight 20s infinite linear; }
+      .shimmer { animation: shimmer 3s infinite linear; }
+    ]]></style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1280" height="320" fill="url(#grid)" opacity="0.3"/>
+  
+  <!-- Animated flowing lines (background, behind text) -->
+  <g opacity="0.15">
+    <path class="flow-line" d="M -1280,80 Q 0,40 1280,120" stroke="url(#particleGradient)" stroke-width="2" fill="none"/>
+    <path class="flow-line" d="M -1280,200 Q 0,240 1280,160" stroke="url(#particleGradient)" stroke-width="1.5" fill="none" style="animation-delay: -10s;"/>
+    <path class="flow-line" d="M -1280,280 Q 0,320 1280,240" stroke="url(#particleGradient)" stroke-width="1" fill="none" style="animation-delay: -5s;"/>
+  </g>
+  
+  <!-- Floating particles (background) -->
+  <g opacity="0.4">
+    <circle class="particle" cx="100" cy="320" r="3" fill="#58a6ff" style="animation-delay: 0s;"/>
+    <circle class="particle" cx="250" cy="320" r="2" fill="#a371f7" style="animation-delay: -1s;"/>
+    <circle class="particle" cx="400" cy="320" r="4" fill="#f78166" style="animation-delay: -2s;"/>
+    <circle class="particle" cx="550" cy="320" r="2.5" fill="#58a6ff" style="animation-delay: -3s;"/>
+    <circle class="particle" cx="700" cy="320" r="3.5" fill="#a371f7" style="animation-delay: -4s;"/>
+    <circle class="particle" cx="850" cy="320" r="2" fill="#f78166" style="animation-delay: -5s;"/>
+    <circle class="particle" cx="1000" cy="320" r="3" fill="#58a6ff" style="animation-delay: -6s;"/>
+    <circle class="particle" cx="1150" cy="320" r="2.5" fill="#a371f7" style="animation-delay: -7s;"/>
+    <circle class="particle" cx="180" cy="320" r="3" fill="#f78166" style="animation-delay: -1.5s;"/>
+    <circle class="particle" cx="330" cy="320" r="2" fill="#58a6ff" style="animation-delay: -2.5s;"/>
+    <circle class="particle" cx="480" cy="320" r="3.5" fill="#a371f7" style="animation-delay: -3.5s;"/>
+    <circle class="particle" cx="630" cy="320" r="2.5" fill="#f78166" style="animation-delay: -4.5s;"/>
+    <circle class="particle" cx="780" cy="320" r="3" fill="#58a6ff" style="animation-delay: -5.5s;"/>
+    <circle class="particle" cx="930" cy="320" r="2" fill="#a371f7" style="animation-delay: -6.5s;"/>
+    <circle class="particle" cx="1080" cy="320" r="3.5" fill="#f78166" style="animation-delay: -7.5s;"/>
+  </g>
+  
+  <!-- Pulsing rings (background) -->
+  <g opacity="0.1">
+    <circle class="pulse-ring" cx="200" cy="160" r="60" fill="none" stroke="#58a6ff" stroke-width="1" style="animation-delay: 0s;"/>
+    <circle class="pulse-ring" cx="200" cy="160" r="90" fill="none" stroke="#58a6ff" stroke-width="1" style="animation-delay: 1s;"/>
+    <circle class="pulse-ring" cx="1080" cy="160" r="50" fill="none" stroke="#a371f7" stroke-width="1" style="animation-delay: 1.5s;"/>
+    <circle class="pulse-ring" cx="1080" cy="160" r="80" fill="none" stroke="#a371f7" stroke-width="1" style="animation-delay: 2.5s;"/>
+  </g>
+  
+  <!-- Decorative geometric shapes (background, subtle) -->
+  <g opacity="0.08">
+    <polygon points="640,20 670,80 570,80" fill="#58a6ff"/>
+    <polygon points="640,300 660,240 620,240" fill="#a371f7" style="transform: rotate(180deg); transform-origin: 640 300;"/>
+    <rect x="150" y="130" width="60" height="60" fill="#f78166" transform="rotate(45 180 160)"/>
+    <rect x="1070" y="130" width="50" height="50" fill="#58a6ff" transform="rotate(-30 1095 155)"/>
+  </g>
+  
+  <!-- Title (FOREGROUND - highest z-index) -->
+  <text x="640" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="48" font-weight="800" fill="url(#textGradient)" filter="url(#textGlow)" letter-spacing="1.5">
+    Awesome People Analytics
+  </text>
+  
+  <!-- Subtitle (FOREGROUND) -->
+  <text x="640" y="185" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5">
+    Workforce Data Ecosystem • SaaS &amp; Open-Source
+  </text>
+  
+  <!-- Divider line (foreground) -->
+  <line x1="440" y1="205" x2="840" y2="205" stroke="url(#textGradient)" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Tagline (foreground) -->
+  <text x="640" y="235" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="16" font-weight="500" fill="#8b949e" letter-spacing="1">
+    Payroll-Grounded Benchmarking · Workforce Intelligence · Self-Hosted Analytics Foundations
+  </text>
+  
+  <!-- Version/Date badge (foreground) -->
+  <g>
+    <rect x="540" y="250" width="200" height="28" rx="14" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+    <text x="640" y="271" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+          font-size="13" font-weight="600" fill="#58a6ff">Last Updated: March 2026</text>
+  </g>
+  
+  <!-- Shimmer overlay on title (foreground) -->
+  <text x="640" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+        font-size="48" font-weight="800" fill="url(#textGradient)" filter="url(#textGlow)" letter-spacing="1.5" opacity="0">
+    <animate attributeName="opacity" values="0;1;0" dur="4s" repeatCount="indefinite"/>
+  </text>
+</svg>

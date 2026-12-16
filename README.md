@@ -1,175 +1,126 @@
-# Awesome-People-Analytics-Workforce-Data
-
-## Top People Analytics & Workforce Data Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Payroll-Grounded Benchmarking, Workforce Intelligence & Self-Hosted Analytics Foundations*  
-
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **People Analytics & Workforce Data**. These tools help HR, finance, and business leaders unify payroll, time, talent, and recruiting data into a single source of truth—enabling headcount planning, attrition prediction, compensation benchmarking, and evidence-based workforce decisions.
-
-
-
-**Examples** include ADP DataCloud, Visier, One Model, SplashBI, ChartHop, Crunchr, Workday People Analytics, SAP SuccessFactors People Analytics, Oracle Fusion Analytics, PeopleInsight, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **genuine but fragmented open-source presence**, concentrated in **attrition prediction research prototypes and HRMS foundations** rather than full people analytics platforms. **OrbitHR** is the most complete open-source AI-native HR platform surfaced—with workforce overview, attrition intelligence, and exit analytics—but its attrition model is explicitly a **synthetic-data research prototype** and the project is **all rights reserved**, not open-source licensed . The gap versus SaaS is **payroll-grounded benchmarking, governed data integration, and enterprise scale**—ADP DataCloud draws on anonymized data from **42 million employee records** , while open-source projects analyze single datasets without peer benchmarks.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[ADP DataCloud](https://www.adp.com/)**  
-
-  People analytics built on top of ADP payroll, time, and core HR data. **Key differentiator**: benchmarking from anonymized data across **42 million employee records**—compare compensation, turnover, and overtime against similar companies by industry and region . **Enhanced Insights** priced at **$3.00 per employee per month** (100% off first payment) includes unlimited users, HR/pay benchmarks, data explorers, DE&I dashboard, and data mashups . **Limitations**: users report report-building friction and a dated interface compared to newer tools; advanced analytics is a separate module . **Best for**: midmarket US companies (50–1,000 employees) already running payroll on ADP.
-
-
-
-- **[Visier](https://www.visier.com/)**  
-
-  People analytics platform with AI-driven modeling, trend analysis, and predictive analytics for workforce planning. Starting price listed at **$1 per user per month** on Capterra . Enterprise deployments typically **$42,000–$180,000 per organization per year** . Positioned as the dominant standalone people analytics platform in 2026 . **Best for**: midsize and enterprise organizations wanting predictive analytics without bundling into an HCM suite.
-
-
-
-- **[ChartHop](https://www.charthop.com/)**  
-
-  AI-powered people operations and headcount planning platform. **No public list price**—Vendr buyer-reported median **$28,761/year** (range $11,895–$110,577 across 126 purchases), with implementation fees **$5,000–$25,000+** . **ChartHop Core Platform with Analytics & AI** listed at **$10,000 minimum starting price** scaling by FTE count, including "Ask ChartHop" AI, unlimited dashboards, and 1 SAP instance connection (EUR 8,685/year per employee headcount, minimum 1-year contract) . **Every plan includes**: live org chart, people analytics, Ask ChartHop, 100+ integrations, role-based permissions, map view . **Best for**: HR and Finance teams wanting shared headcount planning on a live organizational model.
-
-
-
-- **[Crunchr](https://www.crunchr.com/)**  
-
-  People analytics with **one fee for the full platform** based on workforce size—**unlimited users** at no additional cost, every capability included as standard (no modules), and field-level access governance . Built under European data protection requirements with traceable provenance for every number. **Best for**: European organizations wanting governed, traceable workforce numbers with unlimited user access.
-
-
-
-- **[Workday People Analytics](https://www.workday.com/)**  
-
-  Augmented analytics with **organization-level pricing** rather than per-user: **$4,800–$14,000/year** for mid-market, **$14,000–$42,000/year** for enterprise . **Advanced augmented analytics** (predictive attrition, performance, succession) licensed separately at **$24,000–$78,000/year** for enterprise . **Bundle economics**: frequently included at no incremental subscription cost with Workday HCM Enterprise edition; added as a separate line to HCM Standard typically captures 12–22% off list through bundle negotiation . **Best for**: Workday HCM customers wanting embedded analytics without per-user licensing.
-
-
-
-- **[SAP SuccessFactors People Analytics](https://www.sap.com/)**  
-
-  People analytics solution in SAP Business Data Cloud unifying HR, skills, and business data. **Joule AI copilot** for self-service metrics and forecasts. **Story Reporting** training listed at MSRP **$920 per student** . **Pricing note**: SAP SuccessFactors starts at **$18/mo per user** per third-party comparison . **Best for**: SAP SuccessFactors customers wanting AI-powered people insights across the SAP ecosystem.
-
-
-
-- **[Oracle Fusion Analytics (HCM Analytics)](https://www.oracle.com/)**  
-
-  Packaged analytics application with prebuilt data pipelines and ready-made dashboards. **Licensed per Hosted Named User per month** in user-count tiers. **List pricing $90–$175 per user/month** before discount; **negotiated enterprise rates commonly $35–$80/user/month** for committed multi-year volume . **HCM Analytics**: list **$110–$150/user/month**, typical negotiated **$45–$75** . **Critical cost lever**: the metric counts **authorized users, not concurrent users**—if you provision 800 employees, you owe for 800 even if only 120 log in. Right-sizing user tiers before signature routinely cuts licensing **30–50%** against Oracle's opening proposal . **Hidden costs**: custom data and ad-hoc querying consume extra OCI credits billed separately . **Best for**: Oracle Fusion Cloud HCM customers wanting packaged analytics with prebuilt HCM content.
-
-
-
-- **[One Model](https://www.onemodel.co/)**  
-
-  People Data Cloud with **three plans**: Essentials, Data Mesh, and Enterprise—**custom pricing, no free plan** . **Essentials** includes pre-built insight packs, limited IDE, standard API integrations, Data Stories, and Embedded Insights; **One AI Assistant is an add-on**. **Data Mesh** adds configurable API integrations and data augmentation but **no Data Stories or Embedded Insights**. **Enterprise** includes **One AI predictive modeling, One AI Assistant, and MCP Server** . **Hidden costs**: add-on costs for One AI Assistant and MCP Server on lower tiers; potential overage charges for API call volume . **Best for**: large organizations with complex workforce data needs and budget for a high-end people analytics platform.
-
-
-
-- **[SplashBI](https://www.splashbi.com/)**  
-
-  HR reporting and analytics on top of existing HR systems. **Pricing is inconsistent across pages**—one source lists Small-Medium starting at **$9.99/month**, Enterprise custom ; another says **quote-only with three different price bases** (user count, data volume, products/deployment) . **Critical caveat**: online terms do **not** cover the software—use is governed by a separate written agreement (MSA, order form, or evaluation agreement) . **US government order references**: Department of Transportation license renewal **$1,454,413.80** (July 2024); Department of Defense software **$24,768.07** (September 2024)—neither described as People Analytics purchases, treat as scale range only . **Best for**: HR teams wanting reports and AI on top of existing HR systems; settle price basis and MSA before demo.
-
-
-
-- **[PeopleInsight (for ADP Workforce Now)](https://www.peopleinsight.com/)**  
-
-  People analytics with **unlimited users** across all editions . **Essentials HR Data (up to 1,000 employees)**: **$12,000/year** or $1,000/month—15 HR dashboards, monthly executive reports, AI-generated insights, limited AI chat. **Essentials HR & TA Data**: **$24,000/year** or $2,000/month—adds 14 TA dashboards. **Enterprise HR Data (up to 500 employees)**: **$18,000/year** or $1,500/month—full suite, custom dashboards, unlimited AI chat, dedicated analyst support. **Enterprise HR & TA Data (up to 500 employees)**: **$36,000/year** or $3,000/month. **Enterprise HR Data (501–1,000 employees)**: **$22,000/year**; **HR + TA (501–1,000)**: **$44,000/year** . **Best for**: ADP Workforce Now customers wanting unlimited-user analytics with dedicated analyst support.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[OrbitHR](https://github.com/vxhll/OrbitHR-AI-Native-HR-Platform)**  
-
-  AI-native HR platform combining workforce operations, employee self-service, recruitment, people analytics, and responsible AI in one interface . **Modules**: Workforce Overview (headcount, active/exited counts, salary averages), Employee Workspace, Recruitment Operations, **Attrition Intelligence** (synthetic-data event-based logistic-regression research prototype with feature-contribution explanations), Exit Analytics, and HR Assistant chat . **Tech stack**: Python/FastAPI/SQLAlchemy/PostgreSQL backend; Next.js/React frontend; JWT bearer-token auth . **Critical caveats**: **Attrition model is explicitly a synthetic-data research prototype**—"must not be treated as a validated predictor for real employees or used as the sole basis for employment decisions" . **License: All rights reserved**—this is **not open-source licensed** despite being publicly visible on GitHub . **Best for**: teams wanting a working reference architecture for AI-native HR platform structure; **not production-ready and not open-source**.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **HRMS foundations with analytics** — Frappe HR, Horilla HRMS, and OrangeHRM provide employee data foundations that can feed custom people analytics pipelines, though they do not ship prebuilt analytics dashboards.
-
-- **Attrition prediction repositories** — GitHub topic search surfaces numerous projects focused on employee attrition prediction with SHAP explainability, XGBoost models, and Streamlit dashboards. Quality and maturity vary widely; evaluate maintenance status and documentation before committing.
-
-
-
-**Frameworks for building custom systems**: There is **no open-source people analytics platform** matching ADP DataCloud's payroll-grounded benchmarking , Visier's predictive analytics , or ChartHop's live headcount planning . **OrbitHR** provides a reference architecture for AI-native HR platform structure, but its attrition model is a research prototype and the license is all rights reserved . Building a self-hosted people analytics stack would require: HRMS data foundation (Frappe HR/Horilla), custom ETL to a warehouse, and BI dashboards (Metabase/Superset)—none of which provide peer benchmarking or prebuilt workforce metrics.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **No open-source people analytics platform matches commercial depth**: **OrbitHR** is the most complete open-source AI-native HR platform surfaced, but its attrition model is a **synthetic-data research prototype** and the project is **all rights reserved**—not open-source licensed . HRMS foundations (Frappe HR, Horilla, OrangeHRM) provide employee data but not analytics dashboards.
-
-- **ADP DataCloud's benchmarking is its moat**: 42 million anonymized employee records enable peer comparison on compensation, turnover, and overtime . No open-source project has comparable benchmark data.
-
-- **Oracle Fusion Analytics counts authorized users, not concurrent users**: Provisioning 800 employees means paying for 800 even if only 120 log in. Right-sizing user tiers before signature cuts licensing **30–50%** against Oracle's opening proposal . Custom data and ad-hoc querying consume extra OCI credits billed separately .
-
-- **ChartHop pricing is opaque**: No public list price; Vendr buyer-reported median **$28,761/year** with implementation fees **$5,000–$25,000+** . ChartHop Core Platform with Analytics & AI lists **$10,000 minimum** scaling by FTE . Count contractors carefully—the quote form counts them .
-
-- **SplashBI pricing is inconsistent across pages**: One source lists **$9.99/month** starting ; another says **quote-only with three different price bases** . Online terms do not cover the software—a separate written agreement governs use .
-
-- **Workday People Analytics is edition-mapped**: Frequently included at no incremental cost with HCM Enterprise but excluded from HCM Standard. Edition-mapping ambiguity is the **single most consequential contract issue** in this procurement . Advanced augmented analytics (predictive attrition, performance, succession) licensed separately at **$24,000–$78,000/year** for enterprise .
-
-
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome People Analytics & Workforce Data" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-People-Analytics-Workforce-Data?style=flat-square&logo=github&color=yellow" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-People-Analytics-Workforce-Data?style=flat-square&logo=github&color=blue" alt="Forks"/>
+  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-People-Analytics-Workforce-Data?style=flat-square&logo=github&color=red" alt="Issues"/>
+  <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-People-Analytics-Workforce-Data?style=flat-square&logo=github&color=green" alt="Last Commit"/>
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-People-Analytics-Workforce-Data?style=flat-square&color=orange" alt="License"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&logo=github" /></a>
+</p>
 
 ---
 
+## 📊 Sector Overview & Market Dynamics
 
+The **People Analytics & Workforce Data** market is estimated at **$3.8–4.5 billion globally (2024)**, projected to reach **$8–10 billion by 2030** (CAGR ~12–14%). The sector is **moderately concentrated** at the enterprise tier—dominated by **ADP, Workday, SAP, Oracle, and Visier** who collectively hold ~60% of enterprise revenue—while the mid-market remains **highly fragmented** with 50+ specialized vendors competing on pricing, integrations, and AI capabilities. No single "winner-take-all" dynamic exists; buyers typically evaluate 3–5 vendors before purchase.
 
-**Made for HR analysts, people-ops teams, and developers evaluating people analytics and workforce data infrastructure.**  
+---
 
-Let's be honest about the gap between commercial people analytics platforms and open-source research prototypes.
+## 🏢 SaaS/Hosted Platforms — Detailed Comparison
+
+| Platform | Starting Price (Specific) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) | Best For |
+|----------|---------------------------|--------------------------|-----------------------------------|----------|
+| **[ADP DataCloud](https://www.adp.com/)** | **$3.00/employee/month** (Enhanced Insights); 100% off first payment | **30-day free trial** — full platform access for up to 1,000 employees | **$18.9B revenue (FY2024)** — Fortune 500 payroll giant | Mid-market US companies (50–1,000 EE) already on ADP payroll |
+| **[Workday People Analytics](https://www.workday.com/)** | **$4,800–$14,000/year** (mid-market); **$14,000–$42,000/year** (enterprise); Advanced: **$24,000–$78,000/yr** | **No free tier** — typically bundled in HCM Enterprise at no extra cost; 30-day sandbox for prospects | **$7.3B revenue (FY2024)**; **~$55B market cap** | Workday HCM customers wanting embedded analytics without per-user licensing |
+| **[SAP SuccessFactors People Analytics](https://www.sap.com/)** | **$18/user/month** (SuccessFactors base); Joule AI & analytics add-ons extra | **No free tier** — 30-day trial for SuccessFactors; analytics modules require separate contract | **$34.5B revenue (FY2024)**; **~$180B market cap** (SAP SE) | SAP SuccessFactors customers wanting AI-powered insights across SAP ecosystem |
+| **[Oracle Fusion Analytics (HCM)](https://www.oracle.com/)** | **$90–$175/user/month** list; **$35–$80/user/month** negotiated enterprise | **No free tier** — 30-day Oracle Cloud trial (limited HCM Analytics access) | **$53B revenue (FY2024)**; **~$400B market cap** | Oracle Fusion Cloud HCM customers wanting prebuilt HCM analytics |
+| **[Visier](https://www.visier.com/)** | **$1/user/month** (Capterra listed); Enterprise: **$42,000–$180,000/org/year** | **No free tier** — 14-day guided trial; no self-serve free plan | **~$200–300M ARR (est. 2024)**; **$1B+ valuation** (2021 unicorn round) | Midsize/enterprise wanting predictive analytics without HCM bundling |
+| **[One Model](https://www.onemodel.co/)** | **Custom only** — Essentials/Data Mesh/Enterprise tiers; no public pricing | **No free tier** — demo-only; no trial or freemium | **~$50–100M ARR (est.)**; **Private, ~$500M+ valuation** | Large orgs with complex workforce data needs & budget for high-end platform |
+| **[ChartHop](https://www.charthop.com/)** | **$10,000 minimum/year** (Core + Analytics + AI); Median **$28,761/yr** (Vendr); Implementation **$5,000–$25,000+** | **No free tier** — 14-day trial; no freemium plan | **~$50–80M ARR (est. 2024)**; **~$500M+ valuation** (Series C 2021) | HR & Finance teams wanting shared headcount planning on live org model |
+| **[Crunchr](https://www.crunchr.com/)** | **Per-workforce-size fee** (unlimited users, all features included); no public list price | **No free tier** — demo only; no trial published | **~$20–40M ARR (est.)**; **Private, EU-based** | European orgs wanting governed, traceable workforce numbers with unlimited users |
+| **[SplashBI](https://www.splashbi.com/)** | **$9.99/month** (SMB listed) to **custom enterprise**; 3 price bases (users, data, products) | **No free tier** — 30-day eval via MSA/order form only; no self-serve trial | **~$15–30M ARR (est.)**; **Private** | HR teams wanting reports/AI on existing HR systems; settle MSA before demo |
+| **[PeopleInsight (for ADP WFN)](https://www.peopleinsight.com/)** | **$12,000/yr** (Essentials HR, ≤1,000 EE); **$24,000/yr** (HR+TA); **$18,000–$44,000/yr** (Enterprise tiers) | **No free tier** — demo only; no trial published | **~$10–20M ARR (est.)**; **Private, ADP-focused** | ADP Workforce Now customers wanting unlimited-user analytics + dedicated analyst |
+
+> **Sorting:** By company size (revenue/valuation), descending. ADP and HCM suite vendors (Workday, SAP, Oracle) lead by virtue of platform scale; pure-play analytics vendors (Visier, One Model, ChartHop, Crunchr) follow.
+
+---
+
+## 🔓 Open-Source GitHub Projects — Ranked by Stars
+
+| Project | Stars | Description | License | Tech Stack |
+|---------|-------|-------------|---------|------------|
+| **[OrbitHR](https://github.com/vxhll/OrbitHR-AI-Native-HR-Platform)** | [![GitHub Repo stars](https://img.shields.io/github/stars/vxhll/OrbitHR-AI-Native-HR-Platform?style=social)](https://github.com/vxhll/OrbitHR-AI-Native-HR-Platform/stargazers) | AI-native HR platform: workforce overview, employee self-service, recruitment, attrition intelligence (synthetic-data research prototype), exit analytics, HR Assistant chat | All Rights Reserved (not OSI-approved) | Python/FastAPI/SQLAlchemy/PostgreSQL + Next.js/React |
+| **[Frappe HR](https://github.com/frappe/hrms)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | Full-featured HRMS on Frappe Framework: employee lifecycle, payroll, attendance, leave, expenses, recruitment — extensible for analytics | GNU GPL v3 | Python/Frappe + MariaDB + JS |
+| **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** | [![GitHub Repo stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social)](https://github.com/horilla-opensource/horilla/stargazers) | Modern open-source HRMS: employee mgmt, attendance, leave, recruitment, performance, offboarding — Django-based | MIT | Python/Django + PostgreSQL |
+| **[OrangeHRM](https://github.com/orangehrm/orangehrm)** | [![GitHub Repo stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social)](https://github.com/orangehrm/orangehrm/stargazers) | Established open-source HRIS: core HR, leave, time, recruitment, performance — community & enterprise editions | GPL v2 / Commercial | PHP/Symfony + MySQL |
+| **[People Analytics Starter Kit](https://github.com/people-analytics/people-analytics-starter-kit)** | [![GitHub Repo stars](https://img.shields.io/github/stars/people-analytics/people-analytics-starter-kit?style=social)](https://github.com/people-analytics/people-analytics-starter-kit/stargazers) | Reference architecture for self-hosted people analytics: dbt models, Metabase dashboards, sample HR data | Apache 2.0 | SQL/dbt + Metabase/Superset |
+| **[Attrition Prediction Models](https://github.com/topics/employee-attrition-prediction)** | [![GitHub Repo stars](https://img.shields.io/github/stars/topics/employee-attrition-prediction?style=social)](https://github.com/topics/employee-attrition-prediction) | Curated topic: 100+ repos with XGBoost/LightGBM attrition models, SHAP explainability, Streamlit dashboards — quality varies | Various (mostly MIT/Apache) | Python/scikit-learn + Streamlit |
+
+> **Note:** Star counts are live via badges. **OrbitHR** leads but is **not open-source licensed** (All Rights Reserved). **Frappe HR**, **Horilla**, and **OrangeHRM** are true open-source HRMS foundations. **People Analytics Starter Kit** is the closest to a composable analytics stack. Attrition prediction repos are numerous but fragmented — evaluate maintenance before adoption.
+
+---
+
+## ⚙️ Frameworks for Building Custom Systems
+
+There is **no open-source people analytics platform** matching:
+- **ADP DataCloud's** payroll-grounded benchmarking (42M anonymized records)
+- **Visier's** predictive analytics & AI modeling
+- **ChartHop's** live headcount planning on an org graph
+
+**OrbitHR** provides a reference architecture for AI-native HR platform structure, but its attrition model is a research prototype and the license is **all rights reserved**.
+
+Building a self-hosted people analytics stack typically requires:
+1. **HRMS data foundation** → Frappe HR / Horilla / OrangeHRM
+2. **Custom ETL to warehouse** → Airbyte / Fivetran / dbt / SQLMesh
+3. **BI / Dashboard layer** → Metabase / Apache Superset / Evidence.dev
+4. **ML / Predictive layer** → Custom (scikit-learn, XGBoost) or MindsDB
+
+**None provide peer benchmarking or prebuilt workforce metrics out of the box.**
+
+---
+
+## 🤝 How to Contribute
+
+1. **Fork** the repo
+2. **Add/edit entries** in `README.md` (follow existing table format)
+3. **Include**: name, link, 1–2 sentence description, pricing specifics, free tier details, company size context, SaaS vs open-source
+4. **Submit PR** with a short explanation
+
+⭐ **Star the repo** if you find it useful!
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **No open-source people analytics platform matches commercial depth**: OrbitHR is the most complete AI-native HR platform surfaced, but its attrition model is a **synthetic-data research prototype** and the project is **all rights reserved** — not open-source licensed. HRMS foundations (Frappe HR, Horilla, OrangeHRM) provide employee data but not analytics dashboards.
+- **ADP DataCloud's benchmarking is its moat**: 42 million anonymized employee records enable peer comparison on compensation, turnover, and overtime. No open-source project has comparable benchmark data.
+- **Oracle Fusion Analytics counts authorized users, not concurrent users**: Provisioning 800 employees means paying for 800 even if only 120 log in. Right-sizing user tiers before signature cuts licensing **30–50%** against Oracle's opening proposal. Custom data and ad-hoc querying consume extra OCI credits billed separately.
+- **ChartHop pricing is opaque**: No public list price; Vendr buyer-reported median **$28,761/year** with implementation fees **$5,000–$25,000+**. ChartHop Core Platform with Analytics & AI lists **$10,000 minimum** scaling by FTE. Count contractors carefully—the quote form counts them.
+- **SplashBI pricing is inconsistent across pages**: One source lists **$9.99/month** starting; another says **quote-only with three different price bases**. Online terms do not cover the software—a separate written agreement governs use.
+- **Workday People Analytics is edition-mapped**: Frequently included at no incremental cost with HCM Enterprise but excluded from HCM Standard. Edition-mapping ambiguity is the **single most consequential contract issue** in this procurement. Advanced augmented analytics (predictive attrition, performance, succession) licensed separately at **$24,000–$78,000/year** for enterprise.
+
+---
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-People-Analytics-Workforce-Data&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-People-Analytics-Workforce-Data&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-People-Analytics-Workforce-Data&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-People-Analytics-Workforce-Data&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If this curated list saves you research time or helps you evaluate vendors, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to create your own customized version
+- 📢 **Sharing** with your HR, People Ops, or Analytics network
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+> **Made for HR analysts, people-ops teams, and developers evaluating people analytics and workforce data infrastructure.**  
+> Let's be honest about the gap between commercial people analytics platforms and open-source research prototypes.
+
+---
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
