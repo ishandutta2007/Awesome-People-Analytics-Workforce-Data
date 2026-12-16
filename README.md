@@ -42,7 +42,7 @@ The **People Analytics & Workforce Data** market is estimated at **$3.8–4.5 bi
 
 ## 🔓 Open-Source GitHub Projects — Ranked by Stars
 
-| Project | Stars | Description | License | Tech Stack |
+| Project | GitHub_Stars | Description | License | Tech Stack |
 |---------|-------|-------------|---------|------------|
 | **[OrbitHR](https://github.com/vxhll/OrbitHR-AI-Native-HR-Platform)** | [![GitHub Repo stars](https://img.shields.io/github/stars/vxhll/OrbitHR-AI-Native-HR-Platform?style=social)](https://github.com/vxhll/OrbitHR-AI-Native-HR-Platform/stargazers) | AI-native HR platform: workforce overview, employee self-service, recruitment, attrition intelligence (synthetic-data research prototype), exit analytics, HR Assistant chat | All Rights Reserved (not OSI-approved) | Python/FastAPI/SQLAlchemy/PostgreSQL + Next.js/React |
 | **[Frappe HR](https://github.com/frappe/hrms)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | Full-featured HRMS on Frappe Framework: employee lifecycle, payroll, attendance, leave, expenses, recruitment — extensible for analytics | GNU GPL v3 | Python/Frappe + MariaDB + JS |
@@ -51,7 +51,7 @@ The **People Analytics & Workforce Data** market is estimated at **$3.8–4.5 bi
 | **[People Analytics Starter Kit](https://github.com/people-analytics/people-analytics-starter-kit)** | [![GitHub Repo stars](https://img.shields.io/github/stars/people-analytics/people-analytics-starter-kit?style=social)](https://github.com/people-analytics/people-analytics-starter-kit/stargazers) | Reference architecture for self-hosted people analytics: dbt models, Metabase dashboards, sample HR data | Apache 2.0 | SQL/dbt + Metabase/Superset |
 | **[Attrition Prediction Models](https://github.com/topics/employee-attrition-prediction)** | [![GitHub Repo stars](https://img.shields.io/github/stars/topics/employee-attrition-prediction?style=social)](https://github.com/topics/employee-attrition-prediction) | Curated topic: 100+ repos with XGBoost/LightGBM attrition models, SHAP explainability, Streamlit dashboards — quality varies | Various (mostly MIT/Apache) | Python/scikit-learn + Streamlit |
 
-> **Note:** Star counts are live via badges. **OrbitHR** leads but is **not open-source licensed** (All Rights Reserved). **Frappe HR**, **Horilla**, and **OrangeHRM** are true open-source HRMS foundations. **People Analytics Starter Kit** is the closest to a composable analytics stack. Attrition prediction repos are numerous but fragmented — evaluate maintenance before adoption.
+> **Note:** Stars_Counts are live via badges. **OrbitHR** leads but is **not open-source licensed** (All Rights Reserved). **Frappe HR**, **Horilla**, and **OrangeHRM** are true open-source HRMS foundations. **People Analytics Starter Kit** is the closest to a composable analytics stack. Attrition prediction repos are numerous but fragmented — evaluate maintenance before adoption.
 
 ---
 
